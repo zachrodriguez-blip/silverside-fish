@@ -12,7 +12,7 @@ An interactive generative art piece featuring a school of silverside fish that s
 
 ## Live Demo
 
-Visit the live demo: [GitHub Pages URL will be here after deployment]
+🌐 **[View Live Demo](https://zachrodriguez-blip.github.io/silverside-fish/)**
 
 ## Local Development
 
