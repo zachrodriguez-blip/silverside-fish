@@ -1,0 +1,10 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Prevent scrollbars */
+    background-color: #001e2b; /* Fallback deep blue */
+}
+
+canvas {
+    display: block; /* Remove default inline spacing */
+}
